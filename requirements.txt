@@ -1,0 +1,24 @@
+# 核心NLP依赖
+spacy>=3.7.0
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.0/en_core_web_sm-3.7.0-py3-none-any.whl
+
+# 语义相似度
+sentence-transformers>=2.2.2
+torch>=2.0.0
+
+# 知识图谱
+networkx>=3.0
+matplotlib>=3.7.0
+
+# GUI界面
+PyQt5>=5.15.9
+
+# 数据处理
+numpy>=1.24.0
+pandas>=2.0.0
+
+# 数据存储
+# sqlite3 为Python内置库，无需安装
+
+# 测试
+pytest>=7.0.0
